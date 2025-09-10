@@ -1,0 +1,4 @@
+pennylane>=0.42.0
+tensorflow>=2.20.0
+numpy>=1.26.0
+matplotlib>=3.5.0
